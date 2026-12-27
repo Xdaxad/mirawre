@@ -23,7 +23,7 @@ export default async function handler(req, res) {
     return;
   }
 
-  const apiKey = (process.env.GROQ_API_KEY || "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").trim();
+  const apiKey = (process.env.GROQ_API_KEY || "").trim();
   if (!apiKey) {
     res.status(500).json({ error: "Server is missing GROQ_API_KEY. Please configure it in your Vercel project settings." });
     return;
